@@ -1,0 +1,8 @@
+
+.idea/
+.venv/
+.venv/
+__pychche__/
+*.pyc
+.env()
+db.sqlite3

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div align="center">
+    <table border="1">
+      <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Author</th>
+          <th>Cover</th>
+      </tr>
+      {% for i in book %}
+       <tr>
+           <td>{{ i.id }}</td>
+           <td>{{ i.name }}</td>
+           <td>{{ i.author }}</td>
+           <td>
+               {% if i.docs %}
+               <a href="{{i.doc.url}}">Views DOC</a>
+               {% else %}
+                  No Doc
+               {% endif %}
+           </td>
+           <td>
+               {% if i.cover %}
+               <img src="{{ i.cover.url }}" height="50px" width="50px">
+               {% else %}
+                  No cover
+               {% endif %}
+           </td>
+           </tr>
+        {% endfor %}
+    </table>
+
+
+</div>
+</body>
+</html>
