@@ -4,5 +4,5 @@
 .venv/
 __pychche__/
 *.pyc
-.env()
+.env
 db.sqlite3
